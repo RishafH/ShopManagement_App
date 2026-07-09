@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1016223018531",
+    "project_id": "lalaadzone-77e43",
+    "storage_bucket": "lalaadzone-77e43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1016223018531:android:f9184407ac404076d68b96",
+        "android_client_info": {
+          "package_name": "com.example.shopmanagement_app_migrated"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCq-FqJoYToN3gAaUFeUc2FNXgqSUXgKPo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
